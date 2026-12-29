@@ -1,0 +1,278 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{needspace}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \needspace{4\baselineskip}
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+\newcommand{\myRole}{Senior Software Engineer}
+
+\begin{center}
+    \small \textbf{Empowering millions through the web}
+    \vspace{4pt}
+    
+    \textbf{\Huge \scshape Divyanshu Garg} \hfill {\myRole} \\ \vspace{2pt}
+
+    \small +91 987 7962 807 $|$ Ludhiana, Punjab, India $|$ \href{mailto:divyanshugarg36@gmail.com}{\underline{divyanshugarg36@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/divyanshugarg36}{\underline{linkedin.com/in/divyanshugarg36}} $|$
+    \href{https://github.com/divyanshugarg36}{\underline{github.com/divyanshugarg36}}
+\end{center}
+
+% -----Career Summary------
+
+\section{Career Summary}
+    \resumeSubHeadingListStart
+        \resumeItem{A {\myRole} with more than 7 years of experience, specializing in cross-platform app development, Fin-tech, systems design, AI, blockchain, application architecture, decentralized applications, and leadership.}
+    \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Senior Software Engineer}{September 2026 -- Present}
+      {Khalis Foundation}{California, US (remote)}
+      \resumeItemListStart
+        \resumeItem{Building free software for reading, searching and presenting Sikh scripture, including \href{https://www.sikhitothemax.org}{\textbf{\underline{SikhiToTheMax}}} (web and desktop) and \textbf{BaniDB}, the database and API behind it.}
+        \resumeItem{\textbf{APIs} - Rewrote the BaniDB and SikhiToTheMax production APIs from Express to \textbf{NestJS and TypeScript} with OpenAPI docs, keeping them compatible with existing web, desktop, mobile and third-party clients.}
+        \resumeItem{\textbf{Real-time sync} - Scaled the Socket.IO and Redis service that lets a congregation follow along on their phones: \textbf{40\% more live sessions} on the same CPU in load tests, and server time for 5,000 joins cut from \textbf{3 min 45 s to 3.2 s}.}
+        \resumeItem{\textbf{AI search} - Built a search that finds a hymn from a description using LLM tool calling, embeddings and PostgreSQL/pgvector; cut median response time from \textbf{4.9 s to 1.7 s} while raising evaluation checks passed from 27/38 to 38/38.}
+        \resumeItem{\textbf{Search quality} - Improved BaniDB's auto-detect search from \textbf{50\% to 85\%} of test queries returning the right line first, and romanized full-line queries from \textbf{11\% to 98\%}.}
+        \resumeItem{\textbf{Web app} - Merged \textbf{130+ pull requests} into the Next.js, React and TypeScript app, covering AI chat, live controller, reading, analytics, accessibility and SEO.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {\myRole}{December 2023 -- July 2026}
+      {Rana Inc.}{Seattle, US (remote)}
+      \resumeItemListStart
+      
+      \resumeItem{\textbf{\underline{OkSubi}} - Led the architecture and development of a full-stack AI-powered real estate platform for a U.S.-based company, managing a team of  \textbf{6 developers} across web, backend, and mobile initiatives. 
+      \newline- Designed and implemented intelligent document processing with AI-powered data extraction, RAG-based chat, task and transaction management, calendar integrations (Google/Apple), authentication systems, and cross-platform iOS/Android applications.
+}
+        \resumeItem{\href{https://www.parkavenuefinance.com/}{\textbf{\underline{PAF Products}}} - Led a long-term fintech project for a U.S. financial firm, delivering a full-scale banking system supporting both fiat and crypto transactions across multiple initiatives. \newline- Architected a secure banking platform with ACH, wire transfers, crypto exchange, Web3/wallet integrations. Integrated KYC, facial/fingerprint, address verification, and AML screening to ensure compliance and security.
+ \newline- Spearheaded integrations with various banking institutions and third-party services to facilitate seamless, high-value transactions.
+ \newline- Led a team of \textbf{8 developers}, driving the successful development and delivery of a robust financial ecosystem supporting multiple products.
+\newline- The platform completed thousands of transactions with a volume of around \textbf{10 Million Dollars}.
+}
+        \resumeItem{\href{https://apps.apple.com/us/app/indetail-by-diversifiedm/id6740396595}{\underline{\textbf{Diversified}}} – A location-based, iOS-first geofencing application built to help employers manage their workforce while enabling employees to track their working hours based on device and location activity. \newline - Led the project from architecture to development, ensuring high code quality and seamless delivery. The app is live on the App Store, actively used across the U.S., and efficiently \textbf{manages 1000's of employees}.}
+
+
+          \resumeItem{\textbf{SELF ID} –  Accelerated the user onboarding process of a React Native interactive dashboards that will engage thousands of users, enhancing user experience.
+\newline
+- Advanced application code quality with detailed testing, reduced new issues frequency by 90\% in QAs
+\newline
+- Spearheaded development of a reusable user interface kit, utilizing Design System to optimize development efficiency by 2X
+\newline
+- Upheld stringent code quality with code reviews to ensure best practices across the SELF team with code quality score of 90+ and designed a custom release process for stakeholders}
+
+
+
+   \resumeItem{\textbf{RetailPath} – \textit{Stock Damage Claim Management Application}
+   
+- Enabling warehouse merchants like \textbf{Target}, \textbf{Walmart}, and \textbf{CVS} to raise claims for damaged or lost inventory efficiently. 
+\newline- Led end-to-end development with an emphasis on a high-performance frontend, tightly integrated with backend systems for a smooth user experience.
+\newline- Drove code quality through structured reviews and performance profiling, enhancing load times and UI responsiveness across critical user flows.
+}
+
+        \resumeItem{Upheld stringent code quality with code reviews to ensure best practices across the products with code quality score of \textbf{90+} and implemented \textbf{custom scripts} to automate the development process and integrations}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Senior Software Engineer}{July 2019 -- November 2023}
+      {Ryazio Technologies LLP}{Samrala, India (remote)}
+      \resumeItemListStart
+        \resumeItem{Orchestrated development of 4+ products across fintech, edtech, healthcare, and lending domains. Led end-to-end frontend and backend execution while managing and mentoring a team of 4 developers.}
+        \resumeItem{\textbf{WePath} - Advocated as a front-end Architect for the platform developed to facilitate in-house use by \href{https://www.charite.de/en/}{\underline{\textbf{Charité – Universitätsmedizin Berlin}}}. WePath featured Whole Slide Image support, enabling users to navigate microscopic organ images like Google Maps and facilitating comprehensive case management \textbf{across the university}.}
+        \resumeItem{\textbf{SkillShape} - Authored and led front-end development of an online learning platform integrated with school systems and timetables. Scaled to \textbf{thousands of users} before operations paused due to the COVID-19 impact.}
+        \resumeItem{\href{https://viveflamenco.com}{\underline{\textbf{Vive Flamencos}}} - Advocated as the front-end architect, significantly enhancing the platform's reach to over 10,000 users by improving accessibility and performance}
+        \resumeItem{\textbf{Merit} - Developed a U.S.-based loan application end-to-end, enabling ACH and credit card transactions. Integrated KYC services and banking partners to ensure compliance and secure financial operations.}
+      \resumeItemListEnd
+
+\resumeItem{\textbf{...and several other impactful projects not listed here to maintain clarity and conciseness in this resume}}
+
+
+    \resumeSubHeadingListEnd
+
+
+% Other Relevant Experience
+\section{Other Relevant Experience}
+    \resumeSubHeadingListStart
+
+        \resumeSubheading
+        {Mentor BRL-CAD}{April 2023 -- Present}
+        {Google Summer of Code}{California, US (remote)}
+        \resumeItemListStart
+            \resumeItem{Currently appointed as a mentor in \href{https://www.linkedin.com/posts/activity-7304939466744373248-X5O-/}{\underline{Google Summer of Code 2026}}, will be leading the development of a new OGV Viewer for BRL-CAD}
+            \resumeItem{Attended Annual \href{https://www.linkedin.com/posts/activity-7251314313217335296-DaTL/}{Mentor Summit} Program in October 2024, \textbf{Google}, \textbf{Sunnyvale, CA, USA} and gave a session on Code Quality}
+            \resumeItem{Mentored in {\underline{Google Summer of Code 2024}}, leading the project management at BRL-CAD}
+        \resumeItemListEnd
+
+        \resumeSubheading
+        {Volunteer Software Engineer}{November 2025 -- August 2026}
+        {Khalis Foundation}{California, US (remote)}
+        \resumeItemListStart
+            \resumeItem{Migrated the SikhiToTheMax web app from a legacy React Router and JavaScript codebase to \textbf{Next.js 15 App Router and TypeScript} in stages, and rebuilt its interface, with \textbf{520+ commits}.}
+            \resumeItem{Created \textbf{sikhi-ui}, the organization's shared React component library, from the first commit: \textbf{430+ commits}, 70 Storybook story files and 90+ version tags.}
+        \resumeItemListEnd
+
+        \resumeSubheading
+        {Contributor BRL-CAD}{March 2022 -- October 2022}
+        {Google Summer of Code}{California, US (remote)}
+            \resumeItemListStart
+            \resumeItem{Contributed to the development of the \href{https://github.com/divyanshugarg36/brl-cad-web}{\underline{open-source brl-cad-web with documentation integration}}, utilizing NextJS, JavaScript, Figma and SCSS to enhance functionality}
+            \resumeItem{Designed the whole figma template, developed the interface, deployed the code on a custom server}
+            \resumeItem{Explore a detailed account of my contributions in my final report on \href{https://summerofcode.withgoogle.com/archive/2022/projects/GW3ONedb}{\underline{Google Summer of Code 2022}}}
+            \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Personal Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Binary Meet} $|$ \emph{Typescript, Ionic React, Node.js, Express, MongoDB}}{May 2020 -- January 2023}
+          \resumeItemListStart
+            \resumeItem{Pioneered full-stack development of mobile Athletic meet application with micro frontend services using Ionic React, TypeScript, and Express to boost user engagement and functionality by 3X}
+            \resumeItem{Managed an active user base of over 3000+ concurrent users and handled 1000+ concurrent queries, demonstrating strong capacity in high-traffic environments and risk management}
+            \resumeItem{Reduced the time spent on attendance processes by 10X, significantly improving operational efficiency}
+          \resumeItemListEnd
+      \resumeProjectHeading
+          {\textbf{IoT: ESP32-Based Home Automation System} $|$ \emph{C Programming, ESP-IDF}}{November 2024 -- March 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a smart home automation system \href{https://github.com/divyanshugarg36/esp-rainmaker-homekit}{\underline{(View on GitHub)}} using multiple ESP32 microcontrollers, enabling remote control over Wi-Fi and the Internet.}
+            \resumeItem{Implemented ESP-IDF/ESP RainMaker/Apple HomeKit for cloud-based IoT control enabling both Android/iOS integrations to the platform.}
+            \resumeItem{Designed and assembled custom hardware circuits, integrating sensors (AHT10, PCF8574).}
+            \resumeItem{Automated repetitive household operations and optimized efficiency with RTOS task synchronization to ensure seamless activity.}            
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Guru Nanak Dev Engineering College}{Punjab, India}
+      {Bachelor of Technology in Computer Science and Engineering}{June 2019 -- April 2022}
+    \resumeSubheading
+      {Guru Nanak Dev Polytechnic College}{Punjab, India}
+      {Diploma in Computer Science and Engineering}{July 2016 -- May 2019}
+  \resumeSubHeadingListEnd
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Key Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: HTML, CSS, JavaScript JS, TypeScript TS, PHP, Python, SASS, DART, C/C++} \\
+     \textbf{Frameworks}{: React, VueJs, Angular, NodeJs, Next.js, ElectronJs, React Native, Ionic, WordPress, NestJs, Material UI, TailwindCSS, Shadcn, Front-end Web Frameworks, State Management, GraphQL, PostgreSQL, Zustand, Express, and Modern JavaScript Frameworks, Hybrid App Development Frameworks} \\
+     \textbf{Skills}{: HTML5, CSS3, Giving Feedback Effectively, Excellent Communication with Clients, UI UX, Responsive Design, Solidity, Front-End Development, Build Software solutions, Highly Scalable Applications, Developing Web Applications, Backend Services, Self Motivated \& Driven Mindset, Analytical Thinking, High-quality code, Conducting Code Reviews, Software Engineering, Product Requirements, Software Architecture, Product Development, Problem management, Product management, Project Planning, Estimation, and scoping, Code Maintainability } \\
+     \textbf{Technologies}{: React, SCSS, Microservices System, Redux, Vuex, RxJS, Next, Canvas \& SVG, REST APIs Development \& API Integrations, SQL server \& NoSQL databases, Websockets, CI/CD, Continuous Integration, Continuous Deployment, Cloudflare, CDNs, Test Automation, Cloud Hosting, Vercel, pnpm, MongoDB Atlas, DynamoDB, ESlint, Gitlab, GitHub, BitBucket, Blockchain Technology, Relational Databases, Sonar Qube, Progressive Web Apps PWA, Web Technologies, Scalable UI Components, Automated Tests, Jest, Cypress, Flutter, NodeJs, MongoDB, Testing frameworks, Unit test, Integration test, and E2E tests, Storybook, OpenAPI, Playwright, Vitest, Vite, Redux Toolkit, Socket.IO, WebRTC, Redis, Prisma, pgvector, SQLite} \\
+     \textbf{Methodologies}{: ES6+, ES7, Decentralized Solutions, Programming, UX Strategy \& Design Principles, High-Quality Web Accessibility Principles, Front-End Architecture, Application Development Process, Application Testing Strategies, Software Development Life Cycle (SDLC), Distributed system development, Desktop App Development, Optimize web applications, Test-Driven Development, System Architecture, End-To-End Product Development, Application Architecture, Continuous Improvements, API design patterns, Containerization, Cross-browser compatibility Issues, System Performance, Agile Development Methods, Design Patterns, Component-based Design Systems} \\
+     \textbf{Developer Tools}{: Git, Docker, Kubernetes, OpenShift, Terraform, NPM, Yarn, Gradle, Jira, ClickUp, Notion, Postman, DevOps, TravisCI, Github Actions, Google Cloud Platform, Amazon Web Services AWS, Microsoft Azure, Webpack VS Code, Trello} \\
+     \textbf{Certifications}{: International English Language Testing System (IELTS) - English Communication Proficiency C1}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,9 @@
+.DS_Store
+# LaTeX build output (PDFs are built by CI)
+resume/*.pdf
+resume/*.aux
+resume/*.log
+resume/*.out
+resume/*.fls
+resume/*.fdb_latexmk
+resume/*.synctex.gz
