@@ -5,8 +5,8 @@
 
 ## I'm a Senior Software Engineer and Tech Enthusiast!
 
-- 🔭 I’m a Senior Software Engineer at Rana Inc., building web and mobile apps with React, React Native and Node.js.
-- 🌱 Google Summer of Code mentor at BRL-CAD and open-source contributor at Khalis Foundation.
+- 🔭 I’m a Senior Software Engineer at Khalis Foundation, working on the STTM (SikhiToTheMax) app.
+- 🌱 Google Summer of Code mentor at BRL-CAD.
 - 👯 I feel awesome while working with others 
 - 🥅 Goals: Contribute to Open Source community and some secrets 😉
 - 😛 Fun fact: I love touch typing. My average speed is 85 wpm.
