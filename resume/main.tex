@@ -69,6 +69,11 @@
   }
 }
 
+% {product and what I did}{impact}
+\newcommand{\resumeProduct}[2]{
+  \resumeItem{#1 \newline \textbf{Impact:} #2}
+}
+
 \newcommand{\resumeSubheading}[4]{
   \vspace{-2pt}\item
     \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
@@ -135,48 +140,23 @@
       {Senior Software Engineer}{September 2026 -- Present}
       {Khalis Foundation}{California, US (remote)}
       \resumeItemListStart
-        \resumeItem{Building free software for reading, searching and presenting Sikh scripture, including \href{https://www.sikhitothemax.org}{\textbf{\underline{SikhiToTheMax}}} (web and desktop) and \textbf{BaniDB}, the database and API behind it.}
-        \resumeItem{\textbf{APIs} - Rewrote the BaniDB and SikhiToTheMax production APIs from Express to \textbf{NestJS and TypeScript} with OpenAPI docs, keeping them compatible with existing web, desktop, mobile and third-party clients.}
-        \resumeItem{\textbf{Real-time sync} - Scaled the Socket.IO and Redis service that lets a congregation follow along on their phones: \textbf{40\% more live sessions} on the same CPU in load tests, and server time for 5,000 joins cut from \textbf{3 min 45 s to 3.2 s}.}
-        \resumeItem{\textbf{AI search} - Built a search that finds a hymn from a description using LLM tool calling, embeddings and PostgreSQL/pgvector; cut median response time from \textbf{4.9 s to 1.7 s} while raising evaluation checks passed from 27/38 to 38/38.}
-        \resumeItem{\textbf{Search quality} - Improved BaniDB's auto-detect search from \textbf{50\% to 85\%} of test queries returning the right line first, and romanized full-line queries from \textbf{11\% to 98\%}.}
-        \resumeItem{\textbf{Web app} - Merged \textbf{130+ pull requests} into the Next.js, React and TypeScript app, covering AI chat, live controller, reading, analytics, accessibility and SEO.}
+        \resumeItem{Building free software for reading, searching and presenting Sikh scripture.}
+        \resumeProduct{\href{https://www.sikhitothemax.org}{\textbf{\underline{SikhiToTheMax Web}}} - Scripture reading and search app (Next.js, React, TypeScript). Merged \textbf{130+ pull requests} across AI chat, live projector control from a phone, saved collections, accessibility and SEO.}{Saved collections now sync across devices, shared pages show rich link previews, and a 43-test Playwright suite guards the core reader journeys.}
+        \resumeProduct{\textbf{Sangat Sync} - Real-time service that lets a congregation follow along on their phones (NestJS, Socket.IO, Redis). Rewrote the SikhiToTheMax API behind it from Express to NestJS and TypeScript, then load-tested and scaled it.}{\textbf{40\% more live sessions} on the same CPU in load tests, and server time for 5,000 joins cut from \textbf{3 min 45 s to 3.2 s}.}
+        \resumeProduct{\textbf{BaniDB} - Public scripture database and API used by web, desktop, mobile and third-party apps. Rewrote it from Express to \textbf{NestJS and TypeScript} with OpenAPI docs, and improved its auto-detect search.}{Right line returned first for \textbf{85\%} of test queries, up from 50\%, and for \textbf{98\%} of romanized full-line queries, up from 11\%. Compatibility checked against the old API on 2,893 requests.}
+        \resumeProduct{\textbf{Khalis AI} - Finds a hymn from a plain description, using LLM tool calling, embeddings and PostgreSQL/pgvector. Results come only from the verified database, so scripture is never invented.}{Median response time cut from \textbf{4.9 s to 1.7 s}, with evaluation checks passed up from 27/38 to 38/38.}
+        \resumeProduct{\textbf{SikhiToTheMax Desktop} - Electron app for projecting scripture to a congregation. Fixed search, navigation and remote control, and added source, writer and raag to the projected display.}{Search results and their order now match the public BaniDB API.}
       \resumeItemListEnd
 
     \resumeSubheading
       {\myRole}{December 2023 -- July 2026}
       {Rana Inc.}{Seattle, US (remote)}
       \resumeItemListStart
-      
-      \resumeItem{\textbf{\underline{OkSubi}} - Led the architecture and development of a full-stack AI-powered real estate platform for a U.S.-based company, managing a team of  \textbf{6 developers} across web, backend, and mobile initiatives. 
-      \newline- Designed and implemented intelligent document processing with AI-powered data extraction, RAG-based chat, task and transaction management, calendar integrations (Google/Apple), authentication systems, and cross-platform iOS/Android applications.
-}
-        \resumeItem{\href{https://www.parkavenuefinance.com/}{\textbf{\underline{PAF Products}}} - Led a long-term fintech project for a U.S. financial firm, delivering a full-scale banking system supporting both fiat and crypto transactions across multiple initiatives. \newline- Architected a secure banking platform with ACH, wire transfers, crypto exchange, Web3/wallet integrations. Integrated KYC, facial/fingerprint, address verification, and AML screening to ensure compliance and security.
- \newline- Spearheaded integrations with various banking institutions and third-party services to facilitate seamless, high-value transactions.
- \newline- Led a team of \textbf{8 developers}, driving the successful development and delivery of a robust financial ecosystem supporting multiple products.
-\newline- The platform completed thousands of transactions with a volume of around \textbf{10 Million Dollars}.
-}
-        \resumeItem{\href{https://apps.apple.com/us/app/indetail-by-diversifiedm/id6740396595}{\underline{\textbf{Diversified}}} – A location-based, iOS-first geofencing application built to help employers manage their workforce while enabling employees to track their working hours based on device and location activity. \newline - Led the project from architecture to development, ensuring high code quality and seamless delivery. The app is live on the App Store, actively used across the U.S., and efficiently \textbf{manages 1000's of employees}.}
-
-
-          \resumeItem{\textbf{SELF ID} –  Accelerated the user onboarding process of a React Native interactive dashboards that will engage thousands of users, enhancing user experience.
-\newline
-- Advanced application code quality with detailed testing, reduced new issues frequency by 90\% in QAs
-\newline
-- Spearheaded development of a reusable user interface kit, utilizing Design System to optimize development efficiency by 2X
-\newline
-- Upheld stringent code quality with code reviews to ensure best practices across the SELF team with code quality score of 90+ and designed a custom release process for stakeholders}
-
-
-
-   \resumeItem{\textbf{RetailPath} – \textit{Stock Damage Claim Management Application}
-   
-- Enabling warehouse merchants like \textbf{Target}, \textbf{Walmart}, and \textbf{CVS} to raise claims for damaged or lost inventory efficiently. 
-\newline- Led end-to-end development with an emphasis on a high-performance frontend, tightly integrated with backend systems for a smooth user experience.
-\newline- Drove code quality through structured reviews and performance profiling, enhancing load times and UI responsiveness across critical user flows.
-}
-
-        \resumeItem{Upheld stringent code quality with code reviews to ensure best practices across the products with code quality score of \textbf{90+} and implemented \textbf{custom scripts} to automate the development process and integrations}
+        \resumeItem{\textbf{\underline{OkSubi}} - AI-powered real estate platform for a U.S.-based company. Led architecture and development with a team of \textbf{6 developers} across web, backend and mobile: AI document data extraction, RAG-based chat, task and transaction management, Google/Apple calendar integrations, authentication, and cross-platform iOS/Android apps.}
+        \resumeProduct{\href{https://www.parkavenuefinance.com/}{\textbf{\underline{PAF Products}}} - Banking platform for a U.S. financial firm, supporting fiat and crypto. Led a team of \textbf{8 developers} and architected ACH and wire transfers, crypto exchange and Web3 wallet integrations, with KYC, facial/fingerprint, address verification and AML screening.}{Thousands of transactions completed, with a volume of around \textbf{10 Million Dollars}.}
+        \resumeProduct{\href{https://apps.apple.com/us/app/indetail-by-diversifiedm/id6740396595}{\underline{\textbf{Diversified}}} - iOS-first geofencing app that tracks employees' working hours from device location and activity. Led the project from architecture to delivery.}{Live on the App Store, used across the U.S. and \textbf{managing 1000's of employees}.}
+        \resumeProduct{\textbf{SELF ID} - React Native app with interactive dashboards. Sped up user onboarding, built a reusable UI kit on the design system, and set up code reviews and a custom release process for stakeholders.}{\textbf{90\% fewer} new issues found in QA, \textbf{2X} development efficiency from the UI kit, and a code quality score of 90+.}
+        \resumeItem{\textbf{RetailPath} - Stock damage claims app that lets warehouse merchants like \textbf{Target}, \textbf{Walmart} and \textbf{CVS} claim for damaged or lost inventory. Led end-to-end development, and improved load times and UI responsiveness through performance profiling and structured reviews.}
     \resumeItemListEnd
 
     \resumeSubheading
@@ -184,10 +164,10 @@
       {Ryazio Technologies LLP}{Samrala, India (remote)}
       \resumeItemListStart
         \resumeItem{Orchestrated development of 4+ products across fintech, edtech, healthcare, and lending domains. Led end-to-end frontend and backend execution while managing and mentoring a team of 4 developers.}
-        \resumeItem{\textbf{WePath} - Advocated as a front-end Architect for the platform developed to facilitate in-house use by \href{https://www.charite.de/en/}{\underline{\textbf{Charité – Universitätsmedizin Berlin}}}. WePath featured Whole Slide Image support, enabling users to navigate microscopic organ images like Google Maps and facilitating comprehensive case management \textbf{across the university}.}
-        \resumeItem{\textbf{SkillShape} - Authored and led front-end development of an online learning platform integrated with school systems and timetables. Scaled to \textbf{thousands of users} before operations paused due to the COVID-19 impact.}
-        \resumeItem{\href{https://viveflamenco.com}{\underline{\textbf{Vive Flamencos}}} - Advocated as the front-end architect, significantly enhancing the platform's reach to over 10,000 users by improving accessibility and performance}
-        \resumeItem{\textbf{Merit} - Developed a U.S.-based loan application end-to-end, enabling ACH and credit card transactions. Integrated KYC services and banking partners to ensure compliance and secure financial operations.}
+        \resumeProduct{\textbf{WePath} - Digital pathology platform where users navigate microscopic organ images like Google Maps, with Whole Slide Image support and case management. Front-end architect.}{Built for in-house use \textbf{across the university} at \href{https://www.charite.de/en/}{\underline{\textbf{Charité – Universitätsmedizin Berlin}}}.}
+        \resumeProduct{\textbf{SkillShape} - Online learning platform integrated with school systems and timetables. Authored and led front-end development.}{Scaled to \textbf{thousands of users} before operations paused due to COVID-19.}
+        \resumeProduct{\href{https://viveflamenco.com}{\underline{\textbf{Vive Flamencos}}} - Front-end architect, focused on accessibility and performance.}{Reach extended to over \textbf{10,000 users}.}
+        \resumeItem{\textbf{Merit} - U.S.-based loan application, developed end-to-end with ACH and credit card transactions, KYC services and banking partner integrations for compliance.}
       \resumeItemListEnd
 
 \resumeItem{\textbf{...and several other impactful projects not listed here to maintain clarity and conciseness in this resume}}
@@ -213,8 +193,9 @@
         {Volunteer Software Engineer}{November 2025 -- August 2026}
         {Khalis Foundation}{California, US (remote)}
         \resumeItemListStart
-            \resumeItem{Migrated the SikhiToTheMax web app from a legacy React Router and JavaScript codebase to \textbf{Next.js 15 App Router and TypeScript} in stages, and rebuilt its interface, with \textbf{520+ commits}.}
-            \resumeItem{Created \textbf{sikhi-ui}, the organization's shared React component library, from the first commit: \textbf{430+ commits}, 70 Storybook story files and 90+ version tags.}
+            \resumeProduct{\textbf{SikhiToTheMax Web} - Migrated the app from a legacy React Router and JavaScript codebase to \textbf{Next.js 15 App Router and TypeScript} in stages, and rebuilt its interface (\textbf{520+ commits}).}{Legacy runtime fully retired, leaving Next.js as the only one to maintain.}
+            \resumeProduct{\textbf{sikhi-ui} - Created the organization's shared React component library from the first commit (\textbf{430+ commits}).}{Used by the SikhiToTheMax web app, with 70 Storybook story files and 90+ version tags.}
+            \resumeItem{\textbf{Gurdham} - Gurdwara directory for mobile and web. Built the React Native app's navigation, search, favourites, maps and detail screens, and a PostgreSQL/Prisma backend with a generated API client shared by both.}
         \resumeItemListEnd
 
         \resumeSubheading
