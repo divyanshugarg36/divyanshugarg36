@@ -1,0 +1,72 @@
+name: Resume
+
+on:
+  push:
+    branches: [main]
+    paths: ["resume/**", ".github/workflows/resume.yml"]
+  pull_request:
+    paths: ["resume/**", ".github/workflows/resume.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: resume-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - source: main
+            output: Divyanshu_Garg_Resume
+          - source: Cover
+            output: Divyanshu_Garg_Cover_Letter
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Compile LaTeX
+        uses: xu-cheng/latex-action@v4
+        with:
+          working_directory: resume
+          root_file: ${{ matrix.source }}.tex
+
+      - name: Name the PDF
+        run: |
+          mkdir dist
+          cp "resume/${{ matrix.source }}.pdf" "dist/${{ matrix.output }}.pdf"
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.output }}
+          path: dist/*.pdf
+          if-no-files-found: error
+
+  # Only main updates the release, so its download links always serve the current PDFs.
+  release:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TAG: resume-latest
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: Divyanshu_Garg_*
+          merge-multiple: true
+          path: dist
+
+      - name: Update release
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 ||
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "Resume (latest)"
+          gh release edit "$TAG" --notes "Built from $GITHUB_SHA"
+          gh release upload "$TAG" dist/*.pdf --clobber

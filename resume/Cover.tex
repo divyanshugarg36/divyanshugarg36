@@ -1,0 +1,164 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+\usepackage[useregional]{datetime2}
+
+\newcommand{\formattedtoday}{\DTMdisplaydate{\the\year}{\the\month}{\the\day}{-1}}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+
+\newcommand{\companyName}{HackerRank}
+\newcommand{\userRole}{Senior Software Engineer}
+\newcommand{\applicationRole}{Senior Software Engineer - Fullstack }
+
+\begin{center}
+    \textbf{\Huge \scshape Divyanshu Garg} \\ \vspace{1pt}
+    \small +91 9877962807 $|$ Ludhiana, Punjab, India $|$ \href{mailto:divyanshugarg36@gmail.com}{\underline{divyanshugarg36@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/divyanshugarg36}{\underline{linkedin.com/in/divyanshugarg36}} $|$
+    \href{https://github.com/divyanshugarg36}{\underline{github.com/divyanshugarg36}}
+    \vspace{2pt}
+    \hrule
+\end{center}
+
+% -----Career Summary------
+
+\resumeSubHeadingListStart
+    \item {Date: \formattedtoday} \newline \newline
+    \textbf{Hiring Manager} \newline
+    \textbf{\companyName} \newline
+    {Bangalore, India} \newline \newline
+    {Dear Hiring Manager,} \newline \newline
+    \textbf{Subject: Application for \applicationRole at \companyName} \newline \newline
+
+I am writing to express my enthusiasm for the \applicationRole Role at \companyName, which perfectly suits my experience and skill set. With six years of experience as a \userRole, I believe I am an excellent match for the job due to my familiarity with the technologies advertised in the job post. \newline \newline
+
+ I have worked directly with a Huge US Fintech Organisation Park Avenue Finance, and learned a lot about FinTech and Compliance. In my current role as a \userRole at Rana Inc., I made a remarkable contribution to improving code quality standards and managed a team on their project. During my time there, I planned, developed, and managed a team comprising 8 members to deliver robust and optimized applications.\newline \newline
+
+My passion for problem-solving and writing clean, maintainable, and efficient code are commendable. I have been maintaining a habit of reading open-source code, blogs, and other sources to learn new practices and technology, which has already helped me a lot in my career to sense and write clean code. Therefore, I always encourage developers to write code that lasts not for months but for years. \newline \newline
+
+My proficiency in core software engineering, like systems design, software architecture, Microservices architecture, leadership, etc., has earned me many endorsements from my seniors. I am passionate about my work and a quick learner. I am always open to new technologies and adapt them very quickly. Moreover, I have a love for developing pixel-perfect frontend designs. I focus on making the application and development experience better for everyone. \newline \newline
+
+I have worked on developing and maintaining open-source for BRL-CAD. I am very enthusiastic about the open-source community, and I have been a part of BRL-CAD for more than two years as a mentor in Google Summer of Code, an open-source community working on CAD software. I have made some solid contributions to the open-source community with these organizations. I was also invited to Google HQ at Sunnyvale, California, for the Google Summer of Code Mentor Summit which i attended in October 2024  \newline \newline
+
+I am ready to contribute for the above-mentioned role in \companyName. Thank you for considering my application. I am very keen to discuss how I can contribute to \companyName ongoing success and growth. \newline \newline
+
+
+    {Best Regards,} \newline
+    \textbf{Divyanshu Garg} \newline
+    {\userRole}
+    
+\resumeSubHeadingListEnd
+        
+
+
+%-------------------------------------------
+\end{document}
